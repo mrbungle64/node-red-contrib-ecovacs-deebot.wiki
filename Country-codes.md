@@ -1,6 +1,6 @@
 A list of values for the country code configuration value can be seen below.
 
-If you experience problems with your selected country code, please try `WW` (World wide) or a different country code from another country.
+If you experience problems with your selected country code, please try `WW` (World wide) or a different country code (e.g. `US`, `UK`) from another country.
 
 |country code|name of the country|
 |-|-|
